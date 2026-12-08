@@ -1,0 +1,3 @@
+CREATE USER IF NOT EXISTS 'readonly'@'%' IDENTIFIED BY 'password';
+GRANT SELECT, SHOW VIEW ON demo.* TO 'readonly'@'%';
+FLUSH PRIVILEGES;

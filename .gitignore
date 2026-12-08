@@ -1,0 +1,7 @@
+node_modules/
+dist/
+build/
+.env
+generated/ERD.md
+*.log
+.DS_Store
